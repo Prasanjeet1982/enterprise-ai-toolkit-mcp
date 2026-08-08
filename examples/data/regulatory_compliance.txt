@@ -1,0 +1,10 @@
+ENTERPRISE BFSI REGULATORY COMPLIANCE MANDATE 2026
+
+Section 1: Data Retention Standards
+All financial institutions under federal regulatory oversight must retain primary customer identification records and transactional ledgers for a minimum of seven (7) years following account termination.
+
+Section 2: Cryptographic Security Controls
+All customer PII and sensitive account credentials stored at rest must be encrypted using FIPS 140-2 validated AES-256 GCM cryptographic modules. Transmission over public networks requires TLS 1.3 with PFS (Perfect Forward Secrecy).
+
+Section 3: Artificial Intelligence and LLM Risk Controls
+Automated Decisioning Systems (ADS) and Generative AI agents deployed in credit underwriting or customer communications must enforce continuous hallucination monitoring, prompt injection filtering, and automated audit logging of all inference calls.

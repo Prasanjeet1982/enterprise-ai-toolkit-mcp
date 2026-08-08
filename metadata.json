@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise AI Toolkit MCP",
+  "description": "An enterprise MCP server that exposes reusable AI, RAG, document intelligence, knowledge graph, SQL, evaluation, and AI architecture capabilities as standardized tools for AI agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

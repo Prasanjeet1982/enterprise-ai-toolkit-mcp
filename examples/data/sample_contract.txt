@@ -1,0 +1,15 @@
+MASTER SAAS AND SERVICES AGREEMENT
+
+This Master Agreement is entered into on January 15, 2026 ("Effective Date") by and between Acme Financial Systems ("Customer") and CloudScale Enterprise Software Ltd ("Provider").
+
+1. Term & Renewal
+The initial term shall be twenty-four (24) months. Agreement shall automatically renew for successive 12-month periods unless either party provides written notice of non-renewal at least sixty (60) days prior to expiration.
+
+2. Fees & Payment Terms
+Customer agrees to pay $250,000 USD annually for Enterprise SaaS license and support. Payment terms are Net 30 days. Late payments accrue interest at 1.5% per month.
+
+3. Obligations & SLA
+Provider warrants 99.95% monthly Uptime. In the event of a Service Outage exceeding 2 hours, Customer receives 10% monthly service credit.
+
+4. Liability & Indemnification
+Provider maintains capped liability equal to 12 months of fees paid, except for gross negligence or willful misconduct.

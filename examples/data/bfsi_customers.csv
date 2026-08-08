@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,risk_segment,account_balance
+1,Alice,Smith,alice.smith@acme.com,LOW,100420.50
+2,Bob,Johnson,bob.j@fintech.io,MEDIUM,3200.75
+3,Carol,Williams,carol.w@globalcorp.org,LOW,450000.00
+4,David,Brown,david.b@enterprise.com,HIGH,1250000.00
+5,Eve,Davis,eve.d@techpartners.net,LOW,98000.00
